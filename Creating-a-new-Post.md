@@ -1,6 +1,6 @@
 ## Filename
 
-Under `_posts/`, copy an existing Post, naming is something like `YYYY-MM-DD-some-hilarious-saying.markdown`, where `YYYY-MM-DD` is the date of the post, and `some-hilarious-saying` is the lowercase, spaces-converted-to-dashes name of the post, and `.markdown` is, well, the format of the file (it should stay `.markdown`).
+Under `_posts/`, copy an existing Post, naming it something like `YYYY-MM-DD-some-hilarious-saying.markdown`, where `YYYY-MM-DD` is the date of the post, and `some-hilarious-saying` is the lowercase, spaces-converted-to-dashes name of the post, and `.markdown` is, well, the format of the file (it should stay `.markdown`).
 
 ## Structure
 
